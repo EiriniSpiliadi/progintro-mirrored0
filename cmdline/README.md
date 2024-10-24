@@ -8,4 +8,5 @@ byte3: The solution to the problem can be found  with the help of the command "d
 
 byte4: We can find the solution with the help of the commands "find", "cd" and "cat" (find ~ - name "cup.txt") (cd maze)(cd left)(cd right)(cd 8)(cat cup.txt)
 
-byte5: 
+byte5:
+
