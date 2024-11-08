@@ -10,13 +10,13 @@ int main() {
        		return 0;
    	 }
    	 if ( costs_read == 0 ) {
-        	printf ("Terminating");
+        	printf ("Terminating\n");
        		return 1;
 	 }
    	 printf("Please enter the cost of going right: ");
    	 costs_read2 = scanf ("%lld", &cost2);
    	 if (costs_read2 == EOF || costs_read2 == 0){
-       		 printf ("No right cost provided.");
+       		 printf ("No right cost provided.\n");
        		 return 1;
    	 }
    	 if (cost1<=cost2)
