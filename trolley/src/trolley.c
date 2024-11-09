@@ -1,3 +1,6 @@
+/* File: trolley.c */
+/* Author: Eirini Spiliadi*/
+/* This program describes the trolley problem, which concerns the decision that the trolley has to make depending on the cost of turning left or right respectively.*/
 #include <stdio.h>
 int main() {
     long long int cost1,cost2;//cost1 represents the cost of going left, while cost2 represents the cost of going right.
