@@ -8,5 +8,6 @@
 3. Build
 4. Usage
 5. Demo
-## 1. OVERVIEW:
-   This project is an attepmt to simulate the trolley problem. More specifically, the trolley has to decide wether to go left or right based on the cost of each decision, which is defined as input by the user. In this project, the trolley problem is 
+### 1. OVERVIEW:
+   This project is an attepmt to simulate the trolley problem. More specifically, the trolley has to decide multiple times wether to go left or right based on the cost of each decision, which is defined as input by the user.
+   
