@@ -42,3 +42,10 @@ Please enter the cost of going left: Terminating
 linux28:/home/users/sdi2400184/hw0-EiriniSpiliadi/trolley/src>echo $?
 0
 ```
+In addition, if you want to calculate the execution time of this program, you can do it by running the following command:
+```
+linux28:/home/users/sdi2400184/hw0-EiriniSpiliadi/trolley/src>time ./trolley
+Please enter the cost of going left: 55
+Please enter the cost of going right: No right cost provided.
+0.003u 0.000s 0:02.65 0.0%      0+0k 0+0io 0pf+0w
+```
